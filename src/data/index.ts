@@ -1,0 +1,10 @@
+export { navData } from "./nav.data";
+export { heroData } from "./hero.data";
+export { treatmentsData } from "./treatments.data";
+export { approachData } from "./approach.data";
+export { galleryData } from "./gallery.data";
+export { faqData } from "./faq.data";
+export { footerData } from "./footer.data";
+export { aboutData } from "./about.data";
+export { contactData } from "./contact.data";
+export { siteData } from "./site.data";

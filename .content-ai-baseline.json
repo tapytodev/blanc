@@ -1,0 +1,394 @@
+{
+  "site": {
+    "brand": "Blanc Dental",
+    "tagline": "Boutique Dental Studio",
+    "whatsapp": {
+      "phone": "905553330033",
+      "display": "0555 333 00 33",
+      "message": "Merhaba, Blanc Dental'den randevu almak istiyorum.",
+      "label": "Randevu için yazın"
+    },
+    "contact": {
+      "phone": "0555 333 00 33",
+      "email": "info@blancdental.com",
+      "address": "Teşvikiye Caddesi No:45, Nişantaşı / İstanbul",
+      "instagram": "@blancdental",
+      "instagramUrl": "https://instagram.com/blancdental"
+    },
+    "hours": [
+      {
+        "day": "Pazartesi — Cuma",
+        "time": "09:00 — 19:00"
+      },
+      {
+        "day": "Cumartesi",
+        "time": "10:00 — 16:00"
+      },
+      {
+        "day": "Pazar",
+        "time": "Kapalı"
+      }
+    ]
+  },
+  "nav": {
+    "logo": "Blanc Dental",
+    "links": [
+      {
+        "label": "Anasayfa",
+        "href": "/"
+      },
+      {
+        "label": "Hakkımızda",
+        "href": "/hakkimizda"
+      },
+      {
+        "label": "İletişim",
+        "href": "/iletisim"
+      }
+    ],
+    "cta": {
+      "label": "Randevu",
+      "href": "/iletisim"
+    }
+  },
+  "hero": {
+    "eyebrow": "Nişantaşı · Boutique Dental Studio",
+    "title": "Gülüşüne",
+    "titleAccent": "yatırım yap.",
+    "subtitle": "Sessiz lüks bir kliniğin estetik diş hekimliği yaklaşımı. Detayda mükemmeliyet, sonuçta zarafet.",
+    "cta": {
+      "label": "WhatsApp ile randevu",
+      "href": "whatsapp"
+    },
+    "secondary": {
+      "label": "Hizmetler",
+      "href": "#treatments"
+    },
+    "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1200&q=85",
+    "imageAlt": "Blanc Dental klinik iç mekan",
+    "meta": [
+      {
+        "label": "Kuruluş",
+        "value": "Nişantaşı"
+      },
+      {
+        "label": "Uzmanlık",
+        "value": "Estetik & İmplant"
+      }
+    ]
+  },
+  "treatments": {
+    "eyebrow": "Tedavi alanları",
+    "title": "Sessiz bir hassasiyetle",
+    "description": "Her uygulama, doğal görünüm ve uzun ömürlü sonuç hedefiyle tasarlanır.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Estetik Diş Hekimliği",
+        "description": "Lamine veneer ve bonding ile doğal, zarif gülüş hatları."
+      },
+      {
+        "number": "02",
+        "title": "Gülüş Tasarımı",
+        "description": "Yüz hatlarınızla uyumlu, dijital planlamayla kişiselleştirilmiş tasarım."
+      },
+      {
+        "number": "03",
+        "title": "İmplant",
+        "description": "Premium implant sistemleri, minimal invaziv yaklaşımla."
+      },
+      {
+        "number": "04",
+        "title": "Zirkonyum Kaplama",
+        "description": "Işık geçirgen, doğal görünümlü tam seramik restorasyonlar."
+      },
+      {
+        "number": "05",
+        "title": "Diş Beyazlatma",
+        "description": "Klinik ve ev tipi protokollerle güvenli, kalıcı beyazlık."
+      },
+      {
+        "number": "06",
+        "title": "Ortodonti",
+        "description": "Şeffaf plak (clear aligner) ve modern braket uygulamaları."
+      },
+      {
+        "number": "07",
+        "title": "Çene Cerrahisi",
+        "description": "Yirmi yaş ve gömülü diş cerrahisi, sedasyon konforuyla."
+      },
+      {
+        "number": "08",
+        "title": "Genel Diş Tedavisi",
+        "description": "Düzenli kontrol, dolgu ve kanal tedavisi."
+      }
+    ]
+  },
+  "approach": {
+    "eyebrow": "Yaklaşımımız",
+    "title": "Klinik değil, atölye.",
+    "description": "Her hasta için ayrı zaman, ayrı plan. Acelesiz, sessiz, zarif bir deneyim.",
+    "image": "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=1000&q=85",
+    "imageAlt": "Modern klinik teknolojisi",
+    "pillars": [
+      {
+        "label": "01",
+        "title": "Teknoloji",
+        "description": "Dijital tarayıcı, CAD/CAM ve 3D planlama ile öngörülebilir sonuç."
+      },
+      {
+        "label": "02",
+        "title": "Hijyen",
+        "description": "Uluslararası standartlarda sterilizasyon protokolleri, şeffaf süreç."
+      },
+      {
+        "label": "03",
+        "title": "Konfor",
+        "description": "Boutique otel atmosferi, kişisel danışman ve sedasyon seçenekleri."
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Öncesi · Sonrası",
+    "title": "Doğal sonuçlar.",
+    "description": "Gülüş tasarımı, lamine ve zirkonyum uygulamalarımızdan seçili çalışmalar.",
+    "items": [
+      {
+        "title": "Gülüş Tasarımı",
+        "caption": "Lamine veneer, 8 üst diş",
+        "before": "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&q=85",
+        "after": "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&q=85"
+      },
+      {
+        "title": "Zirkonyum Kaplama",
+        "caption": "Tam seramik, 6 ön diş",
+        "before": "https://images.unsplash.com/photo-1581585504879-2c4d088b8e6e?w=800&q=85",
+        "after": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=800&q=85"
+      },
+      {
+        "title": "Beyazlatma",
+        "caption": "Klinik tipi, 90 dk seans",
+        "before": "https://images.unsplash.com/photo-1612886623302-0c5d3e96f78e?w=800&q=85",
+        "after": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=800&q=85"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Sıkça sorulan sorular",
+    "title": "Merak edilenler.",
+    "items": [
+      {
+        "q": "İlk randevuda ne oluyor?",
+        "a": "Klinik müdürümüzle kısa bir karşılama, ardından doktorunuzla detaylı muayene ve dijital tarama. Süreç ortalama 45 dakika sürer."
+      },
+      {
+        "q": "Gülüş tasarımı kaç seansta tamamlanır?",
+        "a": "Vakaya göre değişmekle birlikte 3-5 seans arasındadır. Dijital önizleme ile sonucu uygulamadan önce görürsünüz."
+      },
+      {
+        "q": "Lamine veneer ömrü ne kadardır?",
+        "a": "Doğru bakımla 10-15 yıl arasında kullanılabilir. 6 aylık kontroller önerilir."
+      },
+      {
+        "q": "Sedasyon hizmeti var mı?",
+        "a": "Evet. Anksiyetesi yüksek hastalarımız için bilinçli sedasyon ve genel anestezi seçenekleri mevcuttur."
+      },
+      {
+        "q": "Şeffaf plak (Invisalign) uyguluyor musunuz?",
+        "a": "Evet. Tüm clear aligner sistemlerinde sertifikalı ortodonti uzmanlarımızla hizmet veriyoruz."
+      },
+      {
+        "q": "Ödeme seçenekleri nelerdir?",
+        "a": "Tüm kredi kartları, taksit seçenekleri ve özel sağlık sigortası anlaşmalarımız bulunmaktadır."
+      }
+    ]
+  },
+  "footer": {
+    "brand": "Blanc Dental",
+    "tagline": "Boutique Dental Studio · Nişantaşı",
+    "columns": [
+      {
+        "title": "Klinik",
+        "links": [
+          {
+            "label": "Anasayfa",
+            "href": "/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/hakkimizda"
+          },
+          {
+            "label": "İletişim",
+            "href": "/iletisim"
+          }
+        ]
+      },
+      {
+        "title": "Hizmetler",
+        "links": [
+          {
+            "label": "Estetik Diş Hekimliği",
+            "href": "/#treatments"
+          },
+          {
+            "label": "Gülüş Tasarımı",
+            "href": "/#treatments"
+          },
+          {
+            "label": "İmplant",
+            "href": "/#treatments"
+          },
+          {
+            "label": "Zirkonyum",
+            "href": "/#treatments"
+          }
+        ]
+      },
+      {
+        "title": "İletişim",
+        "links": [
+          {
+            "label": "0555 333 00 33",
+            "href": "tel:+905553330033"
+          },
+          {
+            "label": "info@blancdental.com",
+            "href": "mailto:info@blancdental.com"
+          },
+          {
+            "label": "@blancdental",
+            "href": "https://instagram.com/blancdental"
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "Hakkımızda",
+      "title": "Sessizliğin",
+      "titleAccent": "estetiği.",
+      "description": "Blanc Dental, Nişantaşı'nın merkezinde, klinik mükemmeliyetini boutique bir misafirperverlikle birleştirir.",
+      "image": "https://images.unsplash.com/photo-1629909615184-74f495363b67?w=1200&q=85"
+    },
+    "philosophy": {
+      "eyebrow": "Felsefe",
+      "title": "Az, ama doğru.",
+      "body": [
+        "Her hasta için ayrı zaman ayırırız. Hızlı ve seri üretim değil; düşünülmüş, ölçülmüş, kişiye özel sonuçlar üretiriz.",
+        "İyi diş hekimliğinin görünmez olduğuna inanırız. Müdahalemiz fark edilmemeli, sonuç ise yalnızca daha iyi bir versiyonunuz olmalı."
+      ]
+    },
+    "team": {
+      "eyebrow": "Kadromuz",
+      "title": "Doktor ve uzman kadro",
+      "members": [
+        {
+          "name": "Dr. Selin Aksoy",
+          "role": "Kurucu · Estetik Diş Hekimi",
+          "bio": "İstanbul Üniversitesi, 18 yıllık deneyim. Lamine ve gülüş tasarımı.",
+          "photo": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&q=85"
+        },
+        {
+          "name": "Dr. Mert Kaya",
+          "role": "İmplantoloji & Cerrahi",
+          "bio": "ITI sertifikalı implantolog. Minimal invaziv cerrahi yaklaşımı.",
+          "photo": "https://images.unsplash.com/photo-1612531386530-97286d97c2d2?w=600&q=85"
+        },
+        {
+          "name": "Dr. Ayşe Demir",
+          "role": "Ortodonti Uzmanı",
+          "bio": "Şeffaf plak ve dijital ortodonti üzerine uzmanlık.",
+          "photo": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=600&q=85"
+        },
+        {
+          "name": "Dr. Cem Yıldız",
+          "role": "Endodonti & Genel Tedavi",
+          "bio": "Mikroskobik kanal tedavisi ve restoratif diş hekimliği.",
+          "photo": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=600&q=85"
+        }
+      ]
+    },
+    "facility": {
+      "eyebrow": "Mekan",
+      "title": "Cihaz ve teknoloji",
+      "description": "Dijital iz alma, CBCT, CAD/CAM ve özel sterilizasyon ünitesi — tüm donanım yerinde.",
+      "images": [
+        "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=900&q=85",
+        "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=900&q=85",
+        "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=900&q=85"
+      ]
+    },
+    "sterilization": {
+      "eyebrow": "Hijyen protokolü",
+      "title": "Şeffaf, eksiksiz, izlenebilir.",
+      "items": [
+        {
+          "title": "Otoklav sterilizasyon",
+          "description": "Class B otoklav cihazları, her hasta için tek kullanımlık paketleme."
+        },
+        {
+          "title": "Yüzey dezenfeksiyonu",
+          "description": "Hasta odası her seans öncesi hastane standardında dezenfekte edilir."
+        },
+        {
+          "title": "Hava filtrasyonu",
+          "description": "HEPA filtreli hava sirkülasyonu ve aerosol kontrol sistemleri."
+        },
+        {
+          "title": "İzlenebilirlik",
+          "description": "Her sterilizasyon döngüsü kayıt altına alınır, hasta dosyasına eklenir."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "eyebrow": "İletişim",
+    "title": "Bizi ziyaret edin.",
+    "description": "Nişantaşı'nın merkezinde, sessiz bir sokakta. Randevu için WhatsApp en hızlı yöntemdir.",
+    "blocks": [
+      {
+        "label": "Adres",
+        "lines": [
+          "Teşvikiye Caddesi No:45",
+          "Nişantaşı / İstanbul"
+        ]
+      },
+      {
+        "label": "Telefon · WhatsApp",
+        "lines": [
+          "0555 333 00 33"
+        ],
+        "href": "tel:+905553330033"
+      },
+      {
+        "label": "E-posta",
+        "lines": [
+          "info@blancdental.com"
+        ],
+        "href": "mailto:info@blancdental.com"
+      },
+      {
+        "label": "Instagram",
+        "lines": [
+          "@blancdental"
+        ],
+        "href": "https://instagram.com/blancdental"
+      }
+    ],
+    "partners": {
+      "eyebrow": "Anlaşmalı kurumlar",
+      "title": "Ödeme ve sigorta",
+      "items": [
+        "Tüm kredi kartları",
+        "Bireysel taksit seçenekleri",
+        "Allianz Sigorta",
+        "Anadolu Sigorta",
+        "AXA Sigorta",
+        "Mapfre Sigorta"
+      ]
+    },
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3008.123!2d28.989!3d41.049!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDHCsDAyJzU2LjQiTiAyOMKwNTknMjAuNCJF!5e0!3m2!1str!2str!4v1700000000000"
+  }
+}
